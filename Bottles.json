@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Hydro Flask",
+    "capacity_ml": 1000,
+    "material": "Stainless Steel",
+    "color": "Black",
+    "price_usd": 39.99,
+    "isInsulated": true,
+    "img": "https://example.com/images/hydroflask_black.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Nalgene Wide Mouth",
+    "capacity_ml": 1000,
+    "material": "Plastic (BPA-Free)",
+    "color": "Blue",
+    "price_usd": 15.99,
+    "isInsulated": false,
+    "img": "https://example.com/images/nalgene_blue.jpg"
+  },
+  {
+    "id": 3,
+    "name": "CamelBak Eddy+",
+    "capacity_ml": 750,
+    "material": "Plastic (BPA-Free)",
+    "color": "Purple",
+    "price_usd": 19.95,
+    "isInsulated": false,
+    "img": "https://example.com/images/camelbak_eddy_purple.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Contigo Autoseal Chill",
+    "capacity_ml": 720,
+    "material": "Stainless Steel",
+    "color": "Silver",
+    "price_usd": 24.99,
+    "isInsulated": true,
+    "img": "https://example.com/images/contigo_silver.jpg"
+  },
+  {
+    "id": 5,
+    "name": "S'well Original",
+    "capacity_ml": 500,
+    "material": "Stainless Steel",
+    "color": "White Marble",
+    "price_usd": 35.00,
+    "isInsulated": true,
+    "img": "https://example.com/images/swell_white_marble.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Thermos Stainless King",
+    "capacity_ml": 750,
+    "material": "Stainless Steel",
+    "color": "Red",
+    "price_usd": 29.99,
+    "isInsulated": true,
+    "img": "https://example.com/images/thermos_red.jpg"
+  },
+  {
+    "id": 7,
+    "name": "LifeFactory Glass Bottle",
+    "capacity_ml": 650,
+    "material": "Glass with Silicone Sleeve",
+    "color": "Green",
+    "price_usd": 22.50,
+    "isInsulated": false,
+    "img": "https://example.com/images/lifefactory_green.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Takeya Actives",
+    "capacity_ml": 900,
+    "material": "Stainless Steel",
+    "color": "Blue",
+    "price_usd": 27.95,
+    "isInsulated": true,
+    "img": "https://example.com/images/takeya_blue.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Klean Kanteen Classic",
+    "capacity_ml": 800,
+    "material": "Stainless Steel",
+    "color": "Silver",
+    "price_usd": 31.00,
+    "isInsulated": false,
+    "img": "https://example.com/images/klean_kanteen_silver.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Vapur Element Flexible",
+    "capacity_ml": 750,
+    "material": "Flexible Plastic",
+    "color": "Gray",
+    "price_usd": 12.99,
+    "isInsulated": false,
+    "img": "https://example.com/images/vapur_gray.jpg"
+  }
+]
